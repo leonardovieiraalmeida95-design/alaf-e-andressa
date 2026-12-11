@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alaf e Andressa//Convite de casamento//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Casamento Alaf & Andressa
+X-COMENTARIO:PLACEHOLDER - precisa da data\, horario e local reais antes de publicar. Trocar DTSTART/DTEND\, LOCATION e DESCRIPTION e preencher CONFIG.dataISO no site.js.
+BEGIN:VEVENT
+UID:casamento-alaf-andressa@convite
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270101T160000
+DTEND;TZID=America/Sao_Paulo:20270101T235900
+SUMMARY:Casamento Alaf & Andressa (data a confirmar)
+LOCATION:Local a confirmar
+DESCRIPTION:Data e local ainda a confirmar. Este arquivo sera atualizado.
+END:VEVENT
+END:VCALENDAR
